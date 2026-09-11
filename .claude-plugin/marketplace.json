@@ -1,0 +1,31 @@
+{
+  "name": "claude-skill-plan-hotel-stays",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Plan hotel stays: a ranked hotel and rental comparison with an email-ready price table, powered by the Apify Google Hotels Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-plan-hotel-stays",
+      "source": "./apify-plan-hotel-stays",
+      "skills": "./",
+      "description": "Plan hotel stays: a ranked hotel and rental comparison with an email-ready price table, powered by the Apify Google Hotels Search Scraper.",
+      "keywords": [
+        "apify",
+        "google-hotels",
+        "hotels",
+        "trip-planning",
+        "travel",
+        "rewards",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
