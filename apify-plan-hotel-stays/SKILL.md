@@ -6,6 +6,7 @@ author_url: https://github.com/johnisanerd
 license: MIT
 metadata:
   version: "1.0"
+  keywords: "plan hotel stays, hotel search, compare hotels, where to stay, hotel prices, vacation rentals, rewards program, trip planning, google hotels, apify"
 ---
 
 # Plan Hotel Stays: a ranked hotel and rental comparison with prices
