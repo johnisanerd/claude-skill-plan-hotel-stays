@@ -157,5 +157,4 @@ See `references/gotchas.md` for empty results, the children-ages validation erro
 - Plan flights for the same trip: the `apify-plan-flights` skill, built on https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search?fpr=9n7kx3&fp_sid=skillrepo
 - Plan the whole trip (flights, lodging, and logistics): the `apify-plan-a-trip` skill.
 - Export raw hotel data as JSON: the `apify-scrape-hotel-prices` skill.
-- Destination discovery: https://apify.com/johnvc/google-travel-explore-api?fpr=9n7kx3&fp_sid=skillrepo
 - Restaurants and attractions near a property: https://apify.com/johnvc/google-local-api?fpr=9n7kx3&fp_sid=skillrepo
